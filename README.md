@@ -38,3 +38,9 @@ Proofreaders who read Devanāgarī are very welcome: each repository explains ho
 ## Licence
 
 Transcriptions, notes and audit files: Creative Commons Attribution 4.0 International (CC BY 4.0). Please credit "Cory Svensson, Akṣara Editions" and link to the edition used.
+
+## Related
+
+- [Akṣara Editions](https://github.com/CorySvensson/sanskrit-akshara-editions): verified Sanskrit texts, CC BY 4.0.
+- [Granthālaya](https://github.com/CorySvensson/indic-granthalaya): a library of Indic texts in the public domain.
+- [Indic Findings Register](https://github.com/CorySvensson/indic-findings-register): dated, evidence-based findings from these texts.
