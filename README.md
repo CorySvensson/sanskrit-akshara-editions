@@ -27,6 +27,10 @@ All six were edited for the Kashmir Series by Mukunda Rāma Shāstrī (died 1921
 - **The full history is public.** Each repository's git history shows every step as it was made, from the rules (written before the first letter was transcribed) to the release.
 - **Honest limits.** The passes are made by an AI model (Claude, by Anthropic) under the author's direction. Version 1.0 of each edition follows an independent human proofreading.
 
+## The wider library
+
+For other Indic texts that are in the public domain (earlier editions and translations, with their publication and public-domain dates, and links to licensed e-texts hosted elsewhere), see the companion library **Granthālaya**: https://github.com/CorySvensson/indic-granthalaya
+
 ## Help wanted
 
 Proofreaders who read Devanāgarī are very welcome: each repository explains how to check a verse against the scan and report a correction.
