@@ -4,7 +4,7 @@ Sanskrit texts transcribed **letter by letter** from public-domain printed editi
 
 *Akṣara* means both "letter" and "imperishable".
 
-**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
+**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## The editions (version 0.9, public review drafts)
 
