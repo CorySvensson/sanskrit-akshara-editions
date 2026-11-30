@@ -1,0 +1,36 @@
+# Akṣara Editions
+
+Sanskrit texts transcribed **letter by letter** from public-domain printed editions, with every step of the work open to checking, and free to use under CC BY 4.0.
+
+*Akṣara* means both "letter" and "imperishable".
+
+**By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me.
+
+## The editions (version 0.9, public review drafts)
+
+| Text | What it is | Printed source | Repository |
+|---|---|---|---|
+| Vijñānabhairava | 112 ways of entering awareness, a Śaiva meditation classic | Kashmir Series of Texts and Studies VIII and IX (1918) | [vijnanabhairava-1918](https://github.com/CorySvensson/vijnanabhairava-1918) |
+| Parātriṃśikā (root verses) | the root text Abhinavagupta commented on in the Vivṛti | KSTS XVIII (1918) | [paratrimsika-1918](https://github.com/CorySvensson/paratrimsika-1918) |
+| Janmamaraṇavicāra of Bhaṭṭa Vāmadeva | an inquiry into birth and death | KSTS XIX (1918) | [janmamaranavicara-1918](https://github.com/CorySvensson/janmamaranavicara-1918) |
+| Amaraughaśāsana, attributed to Gorakṣanātha | a Nātha yoga text | KSTS XX (1918) | [amaraughasasana-1918](https://github.com/CorySvensson/amaraughasasana-1918) |
+| Tantravaṭadhānikā of Abhinavagupta | a short summary of the Tantrāloka | KSTS XXIV (1918) | [tantravatadhanika-1918](https://github.com/CorySvensson/tantravatadhanika-1918) |
+| Kāmakalāvilāsa of Puṇyānanda (root verses) | a core Śrīvidyā text | KSTS XII (1918) | [kamakalavilasa-1918](https://github.com/CorySvensson/kamakalavilasa-1918) |
+
+All six were edited for the Kashmir Series by Mukunda Rāma Shāstrī (died 1921); the prints are in the public domain.
+
+## How they are made
+
+- **Only the page images are used.** No existing e-text is copied or consulted while transcribing ("clean room"), so the result is free of other people's rights and can be released openly.
+- **Two independent passes.** Each text is transcribed twice in separate sessions that cannot see each other's work; a script compares them and every difference is settled from a close-up of the printed page, with the image kept.
+- **What is printed is what you get.** Misprints are kept and marked *sic* with the expected form; nothing is silently corrected. These are faithful transcriptions of one print, not critical editions.
+- **The full history is public.** Each repository's git history shows every step as it was made, from the rules (written before the first letter was transcribed) to the release.
+- **Honest limits.** The passes are made by an AI model (Claude, by Anthropic) under the author's direction. Version 1.0 of each edition follows an independent human proofreading.
+
+## Help wanted
+
+Proofreaders who read Devanāgarī are very welcome: each repository explains how to check a verse against the scan and report a correction.
+
+## Licence
+
+Transcriptions, notes and audit files: Creative Commons Attribution 4.0 International (CC BY 4.0). Please credit "Cory Svensson, Akṣara Editions" and link to the edition used.
