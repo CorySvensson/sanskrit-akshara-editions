@@ -21,7 +21,7 @@ All six were edited for the Kashmir Series by Mukunda Rāma Śāstrī (1860-1921
 
 ## How they are made
 
-- **Only the page images are used.** No existing e-text is copied or consulted while transcribing ("clean room"), so the result is free of other people's rights and can be released openly. Afterwards, an outside e-text was used only to point to places worth re-reading on the page; no reading was taken from it.
+- **Only the page images are used.** No existing e-text is copied or consulted while transcribing ("clean room"), so the result is free of other people's rights and can be released openly. Afterwards, other readings (an outside e-text, a machine OCR comparison, and for the Vijñānabhairava an earlier transcription of our own) were used only to point to places worth re-reading on the page; no reading was taken from them.
 - **Two passes, kept apart.** Each text is transcribed twice, by the same AI model in separate sessions that cannot see each other's work; a script compares them and every difference is settled from a close-up of the printed page, with the image kept.
 - **What is printed is what you get.** Misprints are kept and marked *sic* with the expected form; nothing is silently corrected. These are faithful transcriptions of one print, not critical editions.
 - **The full history is public.** Each repository's git history shows every step as it was made, from the rules (written before the first letter was transcribed; any later amendment is dated) to the release.
