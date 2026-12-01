@@ -10,21 +10,21 @@ Sanskrit texts transcribed **letter by letter** from public-domain printed editi
 
 | Text | What it is | Printed source | Repository |
 |---|---|---|---|
-| Vijñānabhairava | 112 ways of entering awareness, a Śaiva meditation classic | Kashmir Series of Texts and Studies VIII and IX (1918) | [vijnanabhairava-1918](https://github.com/CorySvensson/vijnanabhairava-1918) |
+| Vijñānabhairava | traditionally 112 ways (dhāraṇās) of entering awareness, a Śaiva meditation classic | Kashmir Series of Texts and Studies VIII and IX (1918) | [vijnanabhairava-1918](https://github.com/CorySvensson/vijnanabhairava-1918) |
 | Parātriṃśikā (root verses) | the root text Abhinavagupta commented on in the Vivṛti | KSTS XVIII (1918) | [paratrimsika-1918](https://github.com/CorySvensson/paratrimsika-1918) |
 | Janmamaraṇavicāra of Bhaṭṭa Vāmadeva | an inquiry into birth and death | KSTS XIX (1918) | [janmamaranavicara-1918](https://github.com/CorySvensson/janmamaranavicara-1918) |
 | Amaraughaśāsana, attributed to Gorakṣanātha | a Nātha yoga text | KSTS XX (1918) | [amaraughasasana-1918](https://github.com/CorySvensson/amaraughasasana-1918) |
 | Tantravaṭadhānikā of Abhinavagupta | a short summary of the Tantrāloka | KSTS XXIV (1918) | [tantravatadhanika-1918](https://github.com/CorySvensson/tantravatadhanika-1918) |
 | Kāmakalāvilāsa of Puṇyānanda (root verses) | a core Śrīvidyā text | KSTS XII (1918) | [kamakalavilasa-1918](https://github.com/CorySvensson/kamakalavilasa-1918) |
 
-All six were edited for the Kashmir Series by Mukunda Rāma Shāstrī (died 1921); the prints are in the public domain.
+All six were edited for the Kashmir Series by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title pages spell the name Mukunda Rāma Shāstrī or Mukund Rām Shāstrī); the prints are in the public domain.
 
 ## How they are made
 
-- **Only the page images are used.** No existing e-text is copied or consulted while transcribing ("clean room"), so the result is free of other people's rights and can be released openly.
-- **Two independent passes.** Each text is transcribed twice in separate sessions that cannot see each other's work; a script compares them and every difference is settled from a close-up of the printed page, with the image kept.
+- **Only the page images are used.** No existing e-text is copied or consulted while transcribing ("clean room"), so the result is free of other people's rights and can be released openly. Afterwards, an outside e-text was used only to point to places worth re-reading on the page; no reading was taken from it.
+- **Two passes, kept apart.** Each text is transcribed twice, by the same AI model in separate sessions that cannot see each other's work; a script compares them and every difference is settled from a close-up of the printed page, with the image kept.
 - **What is printed is what you get.** Misprints are kept and marked *sic* with the expected form; nothing is silently corrected. These are faithful transcriptions of one print, not critical editions.
-- **The full history is public.** Each repository's git history shows every step as it was made, from the rules (written before the first letter was transcribed) to the release.
+- **The full history is public.** Each repository's git history shows every step as it was made, from the rules (written before the first letter was transcribed; any later amendment is dated) to the release.
 - **Honest limits.** The passes are made by an AI model (Claude, by Anthropic) under the author's direction. Version 1.0 of each edition follows an independent human proofreading.
 
 ## The wider library
@@ -41,7 +41,6 @@ Transcriptions, notes and audit files: Creative Commons Attribution 4.0 Internat
 
 ## Related
 
-- [Akṣara Editions](https://github.com/CorySvensson/sanskrit-akshara-editions): verified Sanskrit texts, CC BY 4.0.
 - [Granthālaya](https://github.com/CorySvensson/indic-granthalaya): a library of Indic texts in the public domain.
-- [Indic Findings Register](https://github.com/CorySvensson/indic-findings-register): dated, evidence-based findings from these texts.
+- [Indic Findings Register](https://github.com/CorySvensson/indic-findings-register): dated, evidence-based findings from these texts *(being assembled)*.
 - [Sanskrit Mantra Code Engine](https://github.com/CorySvensson/sanskrit-mantra-code-engine): a Python library of the letter codes of Sanskrit mantra literature, each table with its source, tested against the texts' own stated answers. DOI [10.5281/zenodo.24704292](https://doi.org/10.5281/zenodo.24704292).
