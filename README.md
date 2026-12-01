@@ -44,3 +44,4 @@ Transcriptions, notes and audit files: Creative Commons Attribution 4.0 Internat
 - [Akṣara Editions](https://github.com/CorySvensson/sanskrit-akshara-editions): verified Sanskrit texts, CC BY 4.0.
 - [Granthālaya](https://github.com/CorySvensson/indic-granthalaya): a library of Indic texts in the public domain.
 - [Indic Findings Register](https://github.com/CorySvensson/indic-findings-register): dated, evidence-based findings from these texts.
+- [Sanskrit Mantra Code Engine](https://github.com/CorySvensson/sanskrit-mantra-code-engine): a Python library of the letter codes of Sanskrit mantra literature, each table with its source, tested against the texts' own stated answers. DOI [10.5281/zenodo.24704292](https://doi.org/10.5281/zenodo.24704292).
