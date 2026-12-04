@@ -20,8 +20,9 @@ Sanskrit texts transcribed **letter by letter** from public-domain printed editi
 | Amaraughaśāsana, attributed to Gorakṣanātha | a Nātha yoga text | KSTS XX (1918) | [amaraughasasana-1918](https://github.com/CorySvensson/amaraughasasana-1918) |
 | Tantravaṭadhānikā of Abhinavagupta | a short summary of the Tantrāloka | KSTS XXIV (1918) | [tantravatadhanika-1918](https://github.com/CorySvensson/tantravatadhanika-1918) |
 | Kāmakalāvilāsa of Puṇyānanda (root verses) | a core Śrīvidyā text | KSTS XII (1918) | [kamakalavilasa-1918](https://github.com/CorySvensson/kamakalavilasa-1918) |
+| Stavacintāmaṇi of Bhaṭṭa Nārāyaṇa (root verses) | a hymn to Śiva in 121 verses, commented on by Kṣemarāja | KSTS X (1918) | [stavacintamani-1918](https://github.com/CorySvensson/stavacintamani-1918) |
 
-All six were edited for the Kashmir Series by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title pages spell the name Mukunda Rāma Shāstrī or Mukund Rām Shāstrī); the prints are in the public domain.
+All seven were edited for the Kashmir Series by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title pages spell the name Mukunda Rāma Shāstrī or Mukund Rām Shāstrī); the prints are in the public domain.
 
 ## How they are made
 
