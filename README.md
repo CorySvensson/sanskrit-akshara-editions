@@ -21,14 +21,16 @@ Sanskrit texts transcribed **letter by letter** from public-domain printed editi
 | Tantravaṭadhānikā of Abhinavagupta | a short summary of the Tantrāloka | KSTS XXIV (1918) | [tantravatadhanika-1918](https://github.com/CorySvensson/tantravatadhanika-1918) |
 | Kāmakalāvilāsa of Puṇyānanda (root verses) | a core Śrīvidyā text | KSTS XII (1918) | [kamakalavilasa-1918](https://github.com/CorySvensson/kamakalavilasa-1918) |
 | Stavacintāmaṇi of Bhaṭṭa Nārāyaṇa (root verses) | a hymn to Śiva in 121 verses, commented on by Kṣemarāja | KSTS X (1918) | [stavacintamani-1918](https://github.com/CorySvensson/stavacintamani-1918) |
+| Ṣaṭtriṃśattattvasandoha (root verses) | the thirty-six principles (tattvas) of Śaiva cosmology in 21 āryā verses, commented on by Rājānaka Ānanda | KSTS XIII (1918) | [sattrimsattattvasandoha-1918](https://github.com/CorySvensson/sattrimsattattvasandoha-1918) |
+| Manuṣyālayacandrikā (ascribed to Nīlakaṇṭha) | the Kerala treatise on building houses: site, orientation, the vāstu grid, measures, proportions, roof, doors, wells | Trivandrum Sanskrit Series LVI (1917) | [manusyalayacandrika-1917](https://github.com/CorySvensson/manusyalayacandrika-1917) |
 
-All seven were edited for the Kashmir Series by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title pages spell the name Mukunda Rāma Shāstrī or Mukund Rām Shāstrī); the prints are in the public domain.
+The eight Kashmir Series texts were edited by Mukunda Rāma Śāstrī (1860-1921, per the Deutsche Nationalbibliothek authority record GND 1130592227; the title pages spell the name Mukunda Rāma Shāstrī or Mukund Rām Shāstrī); the prints are in the public domain. The Manuṣyālayacandrikā was edited for the Trivandrum Sanskrit Series by T. Gaṇapati Śāstrī (died 1926); that print is in the public domain too.
 
 ## How they are made
 
-- **Only the page images are used.** No existing e-text is copied or consulted while transcribing ("clean room"), so the result is free of other people's rights and can be released openly. Afterwards, other readings (an outside e-text, a machine OCR comparison, and for the Vijñānabhairava an earlier transcription of our own) were used only to point to places worth re-reading on the page; no reading was taken from them.
+- **Only the page images are used.** No existing e-text is copied or consulted while transcribing ("clean room"), so the result is free of other people's rights and can be released openly. Afterwards, for the Kashmir Series editions, other readings (an outside e-text, a machine OCR comparison, and for the Vijñānabhairava an earlier transcription of our own) were used only to point to places worth re-reading on the page; no reading was taken from them. The Manuṣyālayacandrikā used no outside reading at all.
 - **Two passes, kept apart.** Each text is transcribed twice, by the same AI model in separate sessions that cannot see each other's work; a script compares them and every difference is settled from a close-up of the printed page, with the image kept.
-- **What is printed is what you get.** Misprints are kept and marked *sic* with the expected form; nothing is silently corrected. These are faithful transcriptions of one print, not critical editions.
+- **What is printed is what you get.** Misprints are kept and marked as such (*sic* in the text, or in the edition's comparison files), with the expected form where it is clear; nothing is silently corrected. These are faithful transcriptions of one print, not critical editions.
 - **The full history is public.** Each repository's git history shows every step as it was made, from the rules (written before the first letter was transcribed; any later amendment is dated) to the release.
 - **Honest limits.** The passes are made by an AI model (Claude, by Anthropic) under the author's direction. Version 1.0 of each edition follows an independent human proofreading.
 
